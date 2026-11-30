@@ -431,6 +431,54 @@
      "pages": 1086
     }
    }
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-11-30T19:06:21+00:00",
+   "sites": {
+    "TaxCloud": {
+     "new": 0,
+     "updated": 5,
+     "removed": 0,
+     "pages": 347
+    },
+    "Avalara": {
+     "new": 1,
+     "updated": 2,
+     "removed": 0,
+     "pages": 566
+    },
+    "TaxJar": {
+     "new": 1,
+     "updated": 3,
+     "removed": 2,
+     "pages": 922
+    },
+    "Anrok": {
+     "new": 1,
+     "updated": 9,
+     "removed": 3,
+     "pages": 579
+    },
+    "Numeral": {
+     "new": 31,
+     "updated": 3,
+     "removed": 0,
+     "pages": 508
+    },
+    "Zamp": {
+     "new": 29,
+     "updated": 23,
+     "removed": 3,
+     "pages": 535
+    },
+    "Kintsugi": {
+     "new": 2,
+     "updated": 4,
+     "removed": 0,
+     "pages": 1088
+    }
+   }
   }
  ]
 }

@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "US sales tax compliance software for mid-market ecommerce and SaaS brands",
   "you": "TaxCloud",
-  "generated": "2026-11-23T18:08:13+00:00",
+  "generated": "2026-11-30T19:09:39+00:00",
   "state_updated": "2026-09-30T04:27:42+00:00",
   "repo": "nico497/Competitor-Radar"
  },
@@ -50,15 +50,15 @@
   },
   {
    "name": "Avalara",
-   "tracked": 759,
+   "tracked": 760,
    "considered": 391,
    "own_pricing": "https://www.avalara.com/us/en/products/pricing.html",
    "hubs": []
   },
   {
    "name": "TaxJar",
-   "tracked": 904,
-   "considered": 904,
+   "tracked": 926,
+   "considered": 926,
    "own_pricing": "https://www.taxjar.com/pricing",
    "hubs": [
     "https://www.taxjar.com/customers"
@@ -66,8 +66,8 @@
   },
   {
    "name": "Anrok",
-   "tracked": 705,
-   "considered": 556,
+   "tracked": 706,
+   "considered": 557,
    "own_pricing": "https://www.anrok.com/pricing",
    "hubs": [
     "https://www.anrok.com/type/customer-stories"
@@ -75,8 +75,8 @@
   },
   {
    "name": "Numeral",
-   "tracked": 468,
-   "considered": 467,
+   "tracked": 509,
+   "considered": 508,
    "own_pricing": "https://www.numeral.com/pricing",
    "hubs": [
     "https://www.numeral.com/reviews",
@@ -85,8 +85,8 @@
   },
   {
    "name": "Zamp",
-   "tracked": 4757,
-   "considered": 516,
+   "tracked": 4862,
+   "considered": 548,
    "own_pricing": "https://zamp.com/pricing",
    "hubs": [
     "https://zamp.com/customers",
@@ -95,8 +95,8 @@
   },
   {
    "name": "Kintsugi",
-   "tracked": 2681,
-   "considered": 711,
+   "tracked": 2683,
+   "considered": 713,
    "own_pricing": "https://trykintsugi.com/pricing",
    "hubs": [
     "https://trykintsugi.com/compare"
@@ -127,8 +127,8 @@
   "NetSuite"
  ],
  "excluded": {
-  "templated pages": 6016,
-  "webinars, glossary, events and category pages": 480,
+  "templated pages": 6089,
+  "webinars, glossary, events and category pages": 481,
   "translated pages": 339
  },
  "pages": [
@@ -2151,6 +2151,15 @@
   },
   {
    "site": "Zamp",
+   "url": "https://zamp.com/blog/stripe-tax-pricing",
+   "path": "/blog/stripe-tax-pricing",
+   "type": "pricing",
+   "targets": [
+    "Stripe Tax"
+   ]
+  },
+  {
+   "site": "Zamp",
    "url": "https://zamp.com/blog/taxjar-pricing",
    "path": "/blog/taxjar-pricing",
    "type": "pricing",
@@ -2249,6 +2258,16 @@
    "targets": [
     "Avalara",
     "Numeral"
+   ]
+  },
+  {
+   "site": "Zamp",
+   "url": "https://zamp.com/blog/numeral-vs-kintsugi",
+   "path": "/blog/numeral-vs-kintsugi",
+   "type": "vs_rivals",
+   "targets": [
+    "Numeral",
+    "Kintsugi"
    ]
   },
   {
@@ -2955,6 +2974,13 @@
    "site": "Kintsugi",
    "url": "https://trykintsugi.com/customers/my-yard",
    "path": "/customers/my-yard",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Kintsugi",
+   "url": "https://trykintsugi.com/customers/netdeposited",
+   "path": "/customers/netdeposited",
    "type": "case",
    "targets": []
   },
